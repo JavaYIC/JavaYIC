@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title description">
+  <title id="title">Interface layers</title>
+  <desc id="description">Three offset interface layers on a drafting grid. A sage-green line connects a code panel to an interface layout.</desc>
+
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f3ef"/>
+      <stop offset="1" stop-color="#eaece6"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fafaf6"/>
+      <stop offset="1" stop-color="#f1f4ee"/>
+    </linearGradient>
+    <pattern id="grid" x="128" y="32" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e1e3db" stroke-width="1"/>
+    </pattern>
+    <clipPath id="front-clip">
+      <rect x="432" y="46" width="280" height="144" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <rect x=".5" y=".5" width="959" height="255" rx="10" fill="url(#canvas)" stroke="#d9dcd3"/>
+  <rect x="128" y="32" width="704" height="192" fill="url(#grid)"/>
+  <g fill="none" stroke="#bdc4b7" stroke-width="1">
+    <path d="M128.5 45v-12.5H141 M819 32.5h12.5V45 M128.5 211v12.5H141 M819 223.5h12.5V211"/>
+    <path d="M112 128.5h32m-16-4.5v9m688-4.5h32m-16-4.5v9"/>
+  </g>
+
+  <!-- The two underlying layers share the proportions of the foremost one. -->
+  <rect x="244.5" y="92.5" width="280" height="144" rx="10" fill="#eef0e9" stroke="#ccd3c7"/>
+  <path d="M244.5 116.5h280 M268.5 116.5v120 M268.5 212.5h236" fill="none" stroke="#ccd3c7"/>
+  <path d="M286.5 147.5h68m-68 14h91m-91 14h52" fill="none" stroke="#b9c6b8" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="338.5" y="73.5" width="280" height="144" rx="10" fill="#a4ad9f" opacity=".15"/>
+  <rect x="338.5" y="69.5" width="280" height="144" rx="10" fill="#e1e7dd" stroke="#b9c6b8"/>
+  <path d="M338.5 93.5h280 M362.5 93.5v120 M362.5 189.5h236" fill="none" stroke="#b9c6b8"/>
+  <path d="M380.5 124.5h34m-34 14h34m-34 14h25" fill="none" stroke="#9aa995" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="432.5" y="52.5" width="280" height="144" rx="10" fill="#a4ad9f" opacity=".19"/>
+  <rect x="432.5" y="46.5" width="280" height="144" rx="10" fill="url(#front)" stroke="#a9b8a7"/>
+  <g clip-path="url(#front-clip)">
+    <path d="M432.5 70.5h280 M456.5 70.5v120 M456.5 166.5h256" fill="none" stroke="#a9b8a7"/>
+    <path d="M488.5 70v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96 M456 102.5h256m-256 32h256"
+          fill="none" stroke="#e2e8de"/>
+    <rect x="476.5" y="94.5" width="70" height="48" rx="5" fill="#e0e8db" stroke="#a9b8a7"/>
+    <path d="M487 106.5h22m-22 8h44m-44 8h36m-36 8h16"
+          fill="none" stroke="#8f9f8a" stroke-width="2" stroke-linecap="round"/>
+    <rect x="612.5" y="87.5" width="78" height="62" rx="5" fill="#fafaf6" stroke="#a9b8a7"/>
+    <path d="M612.5 101.5h78 M632.5 101.5v48" fill="none" stroke="#a9b8a7"/>
+    <rect x="641" y="109" width="41" height="24" rx="3" fill="#e0e8db"/>
+    <path d="M641 141h29 M621 110h4m-4 8h4m-4 8h4"
+          fill="none" stroke="#8f9f8a" stroke-width="2" stroke-linecap="round"/>
+    <path d="M546.5 127.5h16a8 8 0 0 0 8-8v-4a8 8 0 0 1 8-8h34"
+          fill="none" stroke="#57715d" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#fafaf6" stroke="#57715d" stroke-width="1.5">
+      <circle cx="546.5" cy="127.5" r="3.5"/>
+      <circle cx="612.5" cy="107.5" r="3.5"/>
+    </g>
+  </g>
+  <path d="M448 58.5h22m5 0h7m168 120h13m5 0h25"
+        fill="none" stroke="#8f9f8a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M712.5 118.5h55m0-4.5v9 M192 187.5h52m-52-4.5v9"
+        fill="none" stroke="#9aa995"/>
+</svg>

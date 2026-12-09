@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title desc">
+  <title id="title">Sayso 口述流程</title>
+  <desc id="desc">右 Alt 键触发录音，处理得到的文字出现在输入框的光标处。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#202423"/>
+      <stop offset="1" stop-color="#292f2b"/>
+    </linearGradient>
+  </defs>
+
+  <rect x=".5" y=".5" width="959" height="289" rx="10" fill="url(#paper)" stroke="#3a433d"/>
+
+  <path d="M48 145h49m142 0h34m258 0h42" stroke="#63786a" stroke-width="2" fill="none"/>
+
+  <rect x="97" y="101" width="142" height="98" rx="15" fill="#1a211d" stroke="#657a69"/>
+  <rect x="97" y="93" width="142" height="98" rx="15" fill="#35423a" stroke="#657a69"/>
+  <text x="168" y="151" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="600" fill="#e0ece0">右 Alt</text>
+
+  <rect x="273" y="103" width="239" height="84" rx="42" fill="#394b3e" stroke="#6e8573"/>
+  <path d="M307 143v4m17-12v20m17-25v30m17-38v46m17-32v18m17-36v54m17-44v34m17-43v52m17-36v20m17-13v6" fill="none" stroke="#b7d0b3" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="m560 137 9 8-9 8" fill="none" stroke="#a7bda6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <rect x="587" y="68" width="314" height="162" rx="16" fill="#1d231f"/>
+  <rect x="578" y="61" width="314" height="162" rx="16" fill="#344038" stroke="#657969"/>
+  <path d="M579 103h312" stroke="#576b5b"/>
+  <path d="M601 82h27" stroke="#657969" stroke-width="3" stroke-linecap="round"/>
+  <text x="610" y="163" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" fill="#e5eee3">明早九点开会</text>
+  <path d="M829 132v39" stroke="#b7d0b3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M610 191h94" stroke="#576b5b" stroke-width="3" stroke-linecap="round"/>
+</svg>
